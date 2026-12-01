@@ -81,12 +81,12 @@
 </div>
 <div class="container">
     <div class="detail-box">
-        <div class="detail-left">
+        <div class="detail-left" style="font-size:32px;">
             <c:choose>
-                <c:when test="${product.category == '数码'}">📱</c:when>
-                <c:when test="${product.category == '书籍'}">📚</c:when>
-                <c:when test="${product.category == '零食'}">🍫</c:when>
-                <c:otherwise>🥤</c:otherwise>
+                <c:when test="${product.category == '数码'}">数码</c:when>
+                <c:when test="${product.category == '书籍'}">书籍</c:when>
+                <c:when test="${product.category == '零食'}">零食</c:when>
+                <c:otherwise>饮料</c:otherwise>
             </c:choose>
         </div>
         <div class="detail-right">
